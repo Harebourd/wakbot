@@ -13,23 +13,23 @@
 
 ---
 
-## 📖 À propos
+##  À propos
 
 WakBot est un assistant de jeu complet pour Wakfu. Il prend en charge les tâches
 répétitives — récolte, surveillance de l'Hôtel de Vente, gestion de plusieurs comptes —
 pour vous laisser le plaisir du jeu. Interface claire, installation en un clic, et
 mises à jour automatiques à chaque nouvelle version.
 
-> 🎉 **Première version publique**, livrée avec le tout nouvel **installateur graphique**.
+>  **Première version publique**, livrée avec le tout nouvel **installateur graphique**.
 
-## 🔥 Fonctionnalités
+##  Fonctionnalités
 
-### 🌱 Récolte & métiers
+### Récolte & métiers
 - **Jardin automatique** — plantation et récolte en continu
 - **Pêche** — détection des bancs et récolte
 - **Suivi de la carte** — position, zones et déplacements
 
-### 🏪 Hôtel de Vente
+###  Hôtel de Vente
 - **Mise en vente** et **retrait** d'objets
 - **Recotation automatique** des prix
 - **Statistiques de ventes** par compte
@@ -47,14 +47,14 @@ mises à jour automatiques à chaque nouvelle version.
 
 | Fichier | Pour qui |
 |---|---|
-| ⭐ **WakfuBot-Installer-3.2.41.exe** | Première installation — l'installateur graphique (recommandé) |
+|  **WakfuBot-Installer-3.2.41.exe** | Première installation — l'installateur graphique (recommandé) |
 | **WakfuBot-Setup-3.2.41-x64.exe** | Installation silencieuse & moteur des mises à jour |
 
 1. Téléchargez **WakfuBot-Installer-3.2.41.exe** ci-dessous.
 2. Lancez-le, choisissez le dossier, cliquez **Installer**.
 3. C'est tout — WakfuBot se met à jour tout seul ensuite.
 
-## 🛡️ Compatibilité
+##  Compatibilité
 
 | | Statut |
 |---|---|
@@ -70,7 +70,7 @@ Besoin d'aide, envie de signaler un bug ou de suivre les nouveautés ?
 
 ---
 
-> ⚠️ **Avertissement** — WakfuBot n'est pas affilié à Ankama. L'utilisation d'un bot sur
+>  **Avertissement** — WakfuBot n'est pas affilié à Ankama. L'utilisation d'un bot sur
 > les serveurs officiels enfreint les conditions d'utilisation d'Ankama et peut entraîner
 > la sanction du compte. Vous l'utilisez à vos propres risques.
 >
