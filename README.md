@@ -15,7 +15,7 @@
 
 ## 📖 À propos
 
-WakfuBot est un assistant de jeu complet pour Wakfu. Il prend en charge les tâches
+WakBot est un assistant de jeu complet pour Wakfu. Il prend en charge les tâches
 répétitives — récolte, surveillance de l'Hôtel de Vente, gestion de plusieurs comptes —
 pour vous laisser le plaisir du jeu. Interface claire, installation en un clic, et
 mises à jour automatiques à chaque nouvelle version.
