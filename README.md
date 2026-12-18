@@ -34,12 +34,12 @@ mises à jour automatiques à chaque nouvelle version.
 - **Recotation automatique** des prix
 - **Statistiques de ventes** par compte
 
-### ⚔️ Combat & assistance
+###  Combat & assistance
 - **Lecture du combat** (PV, combattants, tours)
 - **Capt'chat** — détection et résolution
 - **Relog automatique** après une coupure
 
-### 👥 Multicompte
+###  Multicompte
 - Gestion de **plusieurs comptes** en parallèle
 - Connexion et surveillance indépendantes par compte
 
@@ -58,12 +58,12 @@ mises à jour automatiques à chaque nouvelle version.
 
 | | Statut |
 |---|---|
-| Windows 10/11 (64 bits) | ✅ |
-| Installation sans droits administrateur | ✅ |
-| Mises à jour automatiques | ✅ |
-| Conservation de vos données & réglages | ✅ |
+| Windows 10/11 (64 bits) |
+| Installation sans droits administrateur |
+| Mises à jour automatiques |
+| Conservation de vos données & réglages |
 
-## 💬 Communauté & support
+##  Communauté & support
 
 Besoin d'aide, envie de signaler un bug ou de suivre les nouveautés ?
 **[Rejoignez le Discord →](https://discord.gg/XFgy7fnHZ)**
