@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚔️ WakBot
+#  WakBot
 
 ### Votre assistant de jeu pour Wakfu — récolte, Hôtel de Vente, combat, multicompte
 
